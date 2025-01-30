@@ -18,6 +18,8 @@
 - Press hammer button or select "Build Project" somewhere //UPDATE
 
 ### Step 1.4: Connect Bluepill to laptop running STM32 IDE
+- Adjust BOOT pins so that BOOT0 is 1 and BOOT1 is 0.
+  - **NOTE:** BOOT pins must be in this configuration in order to program the Bluepill ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
 - Plug the USB end of the ST-Link into your laptop.
 - Connect the St-Link Pins to the Bluepill pins as guided in the following table:
 
