@@ -31,4 +31,5 @@
 | 3.3V         | 8           |
 
 ### Step 1.5: Run STM32 project
+- Adjust BOOT pins so that BOOT0 is 0 and BOOT1 is 0.
 - Press green arrow button or select "Run" // UPDATE
