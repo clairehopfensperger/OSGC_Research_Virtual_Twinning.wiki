@@ -91,15 +91,24 @@
 
 ---
 
-## Step 3: Connect Blue Pill to Amplifier Board
+## Step 2: Connect Blue Pill to Amplifier Board
 
-The amplifier 
+The amplifier and its externally connecting signals are shown below.
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/setup_amp_board.jpg" width = 500>
   <br>
   Image of Blue Pill with BOOT pins in 0-0 position.
 </p>
+<br>
+
+- Using the signal identifiers from the image above, connect the Blue Pill and the amplifier as guided in the following table:
+
+| Blue Pill Pin | Amplifier Signal |
+| ------------- | ---------------- |
+| PA5           | Signal           |
+| GND           | GND              |
+
 
 <br>
 
@@ -113,7 +122,7 @@ The amplifier
 
 | Blue Pill Pin | Amplifier Pin | Raspberry Pi GPIO Pin |
 | ------------- | ------------- | --------------------- |
-| 3V3           |               | 1 $~~~~$ (+3.3V)      |
+| +3V3          |               | 1 $~~~~$ (+3.3V)      |
 | GND           |               | 6 $~~~~$ (GND)        |
 | PA2           |               | 10 $~~$ (UART0 RX)    |
 | PA3           |               | 8 $~~~~$ (UART0 TX)   |
