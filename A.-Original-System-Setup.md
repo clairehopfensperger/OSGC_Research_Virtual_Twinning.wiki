@@ -91,6 +91,37 @@
 
 ---
 
-## Step 2: Connect Blue Pill to Raspberry Pi
+## Step 3: Connect Blue Pill to Amplifier Board
 
-### Step 2.1: 
+The amplifier 
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/setup_amp_board.jpg" width = 500>
+  <br>
+  Image of Blue Pill with BOOT pins in 0-0 position.
+</p>
+
+<br>
+
+---
+
+## Step 3: Connect Blue Pill/Amplifier to Raspberry Pi
+
+**NOTE:** This step is different from the original setup step of connecting the Blue Pill to the Raspberry Pi. Before, a UART to USB bus was used, and the Blue Pill was externally powered. Now, the Blue Pill is directly connected to the Raspberry Pi GPIO pins for UART communication and power. Establishing that these direct connections were possible was integral to planning and designing my PCB.
+
+- Connect Blue Pill and Raspberry Pi pins as guided in the following table:
+
+| Blue Pill Pin | Amplifier Pin | Raspberry Pi GPIO Pin |
+| ------------- | ------------- | --------------------- |
+| 3V3           |               | 1 $~~~~$ (+3.3V)      |
+| GND           |               | 6 $~~~~$ (GND)        |
+| PA2           |               | 10 $~~$ (UART0 RX)    |
+| PA3           |               | 8 $~~~~$ (UART0 TX)   |
+|               | Vin           | 2 $~~~~$ (+5V)        |
+
+<br>
+
+---
+
+
+
