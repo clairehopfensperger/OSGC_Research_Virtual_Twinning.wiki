@@ -1,4 +1,4 @@
-## Step 1: Set up STM32 Bluepill
+## Step 1: Set up STM32 Blue Pill
 
 ### Step 1.1: Download STM32 Cube IDE
 - Download the latest version of the IDE [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software).
@@ -11,25 +11,68 @@
 ### Step 1.2: Open STM32 project
 - If using a pre-existing STM32 Cube IDE project, download it.
   - Helpful link for downloading GitHub repos as zipped folders [here](https://download-directory.github.io/).
-  - **TIP:** If it's your first time using this IDE and the Bluepill, try out [this tutorial](https://www.youtube.com/watch?v=MMGTHPxAS5s).
+  - **TIP:** If it's your first time using this IDE and the Blue Pill, try out [this tutorial](https://www.youtube.com/watch?v=MMGTHPxAS5s).
 - To import an existing project, go to `File > Import > General > Existing Projects into Workspace` and then select the desired project.
 
 ### Step 1.3: Build STM32 project
-- Press hammer button or select "Build Project" somewhere //UPDATE
+- Press hammer button or select `Project > Build Project`.
 
-### Step 1.4: Connect Bluepill to laptop running STM32 IDE
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/STM32CubeIDE_Build_Hammer.png" width = 500>
+  <br>
+  "Build" hammer button in the top task bar.
+</p>
+<br>
+
+
+### Step 1.4: Connect Blue Pill to laptop running STM32 IDE
 - Adjust BOOT pins so that BOOT0 is 1 and BOOT1 is 0.
-  - **NOTE:** BOOT pins must be in this configuration in order to program the Bluepill ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
+  - **NOTE:** This BOOT pin configuration tells the Blue Pill to use System memory as the boot space, and this setting puts the Blue Pill in "program mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/Blue_Pill_BOOT_10.jpg" width = 500>
+  <br>
+  Image of Blue Pill with BOOT pins in 1-0 position.
+</p>
+<br>
+
 - Plug the USB end of the ST-Link into your laptop.
-- Connect the St-Link Pins to the Bluepill pins as guided in the following table:
+- Connect the St-Link Pins to the Blue Pill pins as guided in the following table:
 
-| Bluepill Pin | ST-Link Pin |
-| ------------ | ----------- |
-| SWCLK        | 2           |
-| SWDIO        | 4           |
-| GND          | 6           |
-| 3.3V         | 8           |
+| Blue Pill Pin | ST-Link Pin |
+| ------------- | ----------- |
+| SWCLK         | 2           |
+| SWDIO         | 4           |
+| GND           | 6           |
+| 3.3V          | 8           |
 
-### Step 1.5: Run STM32 project
+### Step 1.5: Upload STM32 project to Blue Pill
+- Press green arrow button or select `Run > Run`. 
+  - **Possible issue:** You get pop-up about needing ST-Link Server or about ST-Link Server not being up to date.
+    - **Solution:** Check STM32CubeIDE for updates (little computer icon will be visible on the right side of the bottom taskbar). If it has potential updates, then update and restart the application.
+    - **Solution:** This [youtube video](https://www.youtube.com/watch?v=RDrvFFXttAE) may be helpful.
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/STM32CubeIDE_Run_Arrow.png" width = 500>
+  <br>
+  "Run" green arrow button in the top task bar.
+</p>
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/ST_Link_Error.png" width = 500>
+  <br>
+  Example of possible issue pop-up when running an STM32 project.
+</p>
+<br>
+
+### Step 1.6: Run STM32 Program
 - Adjust BOOT pins so that BOOT0 is 0 and BOOT1 is 0.
-- Press green arrow button or select "Run" // UPDATE
+  - **NOTE:** This BOOT pin configuration tells the Blue Pill to use Main Flash memory as the boot space, and this setting puts the Blue Pill in "operation mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/Blue_Pill_BOOT_00.jpg" width = 500>
+  <br>
+  Image of Blue Pill with BOOT pins in 0-0 position.
+</p>
+<br>
