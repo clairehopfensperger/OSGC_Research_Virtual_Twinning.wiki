@@ -126,7 +126,7 @@ The amplifier and its externally connecting signals are shown below.
 | GND           |               | 6 $~~~~$ (GND)        |
 | PA2           |               | 10 $~~$ (UART0 RX)    |
 | PA3           |               | 8 $~~~~$ (UART0 TX)   |
-|               | Vin           | 2 $~~~~$ (+5V)        |
+|               | Vin (5 V)     | 2 $~~~~$ (+5V)        |
 
 <br>
 
