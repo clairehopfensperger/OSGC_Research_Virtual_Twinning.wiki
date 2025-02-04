@@ -8,11 +8,15 @@
 - Log in using the `myST` button in the top taskbar.
   - **NOTE:** You'll have to create a free STM32 account to connect to when you make your projects.
 
+<br>
+
 ### Step 1.2: Open STM32 project
 - If using a pre-existing STM32 Cube IDE project, download it.
   - Helpful link for downloading GitHub repos as zipped folders [here](https://download-directory.github.io/).
   - **TIP:** If it's your first time using this IDE and the Blue Pill, try out [this tutorial](https://www.youtube.com/watch?v=MMGTHPxAS5s).
 - To import an existing project, go to `File > Import > General > Existing Projects into Workspace` and then select the desired project.
+
+<br>
 
 ### Step 1.3: Build STM32 project
 - Press hammer button or select `Project > Build Project`.
@@ -24,6 +28,7 @@
 </p>
 <br>
 
+<br>
 
 ### Step 1.4: Connect Blue Pill to laptop running STM32 IDE
 - Adjust BOOT pins so that BOOT0 is 1 and BOOT1 is 0.
@@ -34,9 +39,7 @@
   <br>
   Image of Blue Pill with BOOT pins in 1-0 position.
 </p>
-<br>
 
-- Plug the USB end of the ST-Link into your laptop.
 - Connect the St-Link Pins to the Blue Pill pins as guided in the following table:
 
 | Blue Pill Pin | ST-Link Pin |
@@ -45,6 +48,10 @@
 | SWDIO         | 4           |
 | GND           | 6           |
 | 3.3V          | 8           |
+
+- Plug the USB end of the ST-Link into your computer.
+
+<br>
 
 ### Step 1.5: Upload STM32 project to Blue Pill
 - Press green arrow button or select `Run > Run`. 
@@ -66,7 +73,10 @@
 </p>
 <br>
 
-### Step 1.6: Run STM32 Program
+<br>
+
+### Step 1.6: Reboot Blue Pill
+- Disconnect Blue Pill from ST-Link and computer.
 - Adjust BOOT pins so that BOOT0 is 0 and BOOT1 is 0.
   - **NOTE:** This BOOT pin configuration tells the Blue Pill to use Main Flash memory as the boot space, and this setting puts the Blue Pill in "operation mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
 
@@ -76,3 +86,11 @@
   Image of Blue Pill with BOOT pins in 0-0 position.
 </p>
 <br>
+
+<br>
+
+---
+
+## Step 2: Connect Blue Pill to Raspberry Pi
+
+### Step 2.1: 
