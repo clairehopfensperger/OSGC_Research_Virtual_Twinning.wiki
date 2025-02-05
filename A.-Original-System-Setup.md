@@ -98,7 +98,8 @@ The amplifier and its externally connecting signals are shown below.
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/setup_amp_board.jpg" width = 500>
   <br>
-  Image of Blue Pill with BOOT pins in 0-0 position.
+  Image of amplifier board with labeled signal connections. <br>
+  (NOTES: The 5 V signal goes into the board Vin pin. S+ and S- go through a highpass filter before going into the board S+/S- pins.) 
 </p>
 <br>
 
