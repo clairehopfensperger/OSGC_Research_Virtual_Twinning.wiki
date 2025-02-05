@@ -196,7 +196,7 @@ The amplifier and its externally connecting signals are shown below.
 
 ---
 
-### Step 6: Power on Power Supply and Buck Converter
+## Step 6: Power on Power Supply and Buck Converter
 - Turn on the power supply.
 - Turn on the buck converter.
 - Increase the power supply voltage to 24 V.
@@ -207,7 +207,7 @@ The amplifier and its externally connecting signals are shown below.
 
 ---
 
-### Step 7: Run Python script on Raspberry Pi
+## Step 7: Run Python script on Raspberry Pi
 - If you did not need to complete Step 3.2, connect a monitor, keyboard, and mouse to the Raspberry Pi.
 - Open a terminal.
 - Type `cd Documents/ECE\ 449\ Project\ Code` and press `Enter`.
