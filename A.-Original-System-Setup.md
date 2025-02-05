@@ -202,7 +202,6 @@ The amplifier and its externally connecting signals are shown below.
 - Increase the power supply voltage to 24 V.
   - **Possible issue:** The power supply voltage gets stuck below 24 V.
     - **Solution:** Increase the power supply current and then try to increase the voltage again.
-- Turn on buck converter.
 
 <br>
 
@@ -226,3 +225,15 @@ The amplifier and its externally connecting signals are shown below.
 - Close the plot to end the script execution.
 
 <br>
+
+---
+
+## Step 8: Powering everything down
+- Turn off buck converter.
+- Turn off DC power supply. 
+- Shut down Raspberry Pi (`Top left Raspberry Pi logo button > Shut Down`).
+- Unplug power cord from Raspberry Pi.
+- Unplug power cords from buck converter and DC power supply.
+
+<br>
+
