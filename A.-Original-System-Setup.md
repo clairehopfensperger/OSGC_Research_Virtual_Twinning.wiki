@@ -1,3 +1,16 @@
+## Introduction
+
+The 2023/2024 original system setup and description can be found [here](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/wiki).
+
+The following setup and instructions have been slightly altered from the previous year's work to verify that the system works in such a way that it could be converted into a Raspberry Pi hat. The changes I made:
+- Removed the need for additional external power supply for amplifier by using the Raspberry Pi 5 V GPIO pins to power the amplifier.
+- Removed the need for the UART to USB bus between the Blue Pill and the Raspberry Pi by connecting the Blue Pill UART pins directly to the Raspberry Pi TX/RX GPIO pins and configuring the Raspberry Pi for UART.
+- I'm not sure how the Blue Pill was powered before, but now it is powered by the Raspberry Pi 3.3 V GPIO pins.
+
+<br>
+
+---
+
 ## System Setup
 
 ### System Setup Schematic
@@ -9,10 +22,6 @@ Here is a schematic depicting the entire system setup and its connections:
   <br>
   System setup schematic.
 </p>
-<br>
-
-**NOTE:** It has been slightly altered from the original 2023/2024 system setup to remove the need for an additional external power supply.
-
 <br>
 
 ---
@@ -45,8 +54,6 @@ Here is a schematic depicting the entire system setup and its connections:
   <br>
   "Build" hammer button in the top task bar.
 </p>
-<br>
-
 <br>
 
 ### Step 1.4: Connect Blue Pill to laptop running STM32 IDE
@@ -92,8 +99,6 @@ Here is a schematic depicting the entire system setup and its connections:
 </p>
 <br>
 
-<br>
-
 ### Step 1.6: Reboot Blue Pill
 - Disconnect Blue Pill from ST-Link and computer.
 - Adjust BOOT pins so that BOOT0 is 0 and BOOT1 is 0.
@@ -104,8 +109,6 @@ Here is a schematic depicting the entire system setup and its connections:
   <br>
   Image of Blue Pill with BOOT pins in 0-0 position.
 </p>
-<br>
-
 <br>
 
 ---
@@ -152,6 +155,7 @@ The amplifier and its externally connecting signals are shown below.
 
 ### Step 3.2: Enable UART on Raspberry Pi
 - Plug the power cord in to the Raspberry Pi and allow the Raspberry Pi to boot up.
+- Connect a monitor, keyboard, and mouse to the Raspberry Pi.
 - Open a terminal and complete the following steps:
 
 <p align = "center">
@@ -184,7 +188,41 @@ The amplifier and its externally connecting signals are shown below.
 - Connect the DC power supply to the buck converter as guided in the following table:
 
 | DC Power Supply | Buck Converter |
-| --------------- | ------------- |
-| Channel I +     | V1+           |
-| Channel I -     | COM           |
+| --------------- | -------------- |
+| Channel I +     | V1+ / Vin+     |
+| Channel I -     | COM / Vin-     |
 
+<br>
+
+---
+
+### Step 6: Power on Power Supply and Buck Converter
+- Turn on the power supply.
+- Turn on the buck converter.
+- Increase the power supply voltage to 24 V.
+  - **Possible issue:** The power supply voltage gets stuck below 24 V.
+    - **Solution:** Increase the power supply current and then try to increase the voltage again.
+- Turn on buck converter.
+
+<br>
+
+---
+
+### Step 7: Run Python script on Raspberry Pi
+- If you did not need to complete Step 3.2, connect a monitor, keyboard, and mouse to the Raspberry Pi.
+- Open a terminal.
+- Type `cd Documents/ECE\ 449\ Project\ Code` and press `Enter`.
+- Type `python3 ECE_449_RW_to_CSV.py` and press `Enter`.
+- When prompted, type 's' and press `Enter` for the script to run.
+- General expected outcome:
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/python_script_general_expected_outcome.png" width = 600>
+  <br>
+  General expected outcome of python script.
+</p>
+<br>
+
+- Close the plot to end the script execution.
+
+<br>
