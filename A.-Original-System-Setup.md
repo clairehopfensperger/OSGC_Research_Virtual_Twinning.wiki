@@ -1,7 +1,23 @@
+## System Setup
+
+### System Setup Schematic
+
+Here is a schematic depicting the entire system setup and its connections:
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/original_adjusted_setup_schematic.png" width = 1000>
+  <br>
+  System setup schematic.
+</p>
+<br>
+
+**NOTE:** It has been slightly altered from the original 2023/2024 system setup to remove the need for an additional external power supply.
+
+<br>
+
+---
+
 ## Step 1: Set up STM32 Blue Pill
-
-
-
 
 ### Step 1.1: Download STM32 Cube IDE
 - Download the latest version of the IDE [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software).
@@ -137,6 +153,7 @@ The amplifier and its externally connecting signals are shown below.
 ### Step 3.2: Enable UART on Raspberry Pi
 - Plug the power cord in to the Raspberry Pi and allow the Raspberry Pi to boot up.
 - Open a terminal and complete the following steps:
+
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/UART_Raspberry_Pi_steps.png" width = 700>
   <br>
@@ -144,11 +161,30 @@ The amplifier and its externally connecting signals are shown below.
 </p>
 <br>
 
+---
+
+## Step 4: Connect Blue Pill/Amplifier/Raspberry Pi to the Buck Converter
+
+- Connect the amplifier and buck converter signals as guided in the following table:
+  - **NOTE:** Make sure you have the load resistor in parallel to the buck converter connecting Vout+ and Vout-. The load resistor goes between the buck converter and the highpass filter/amplifier.
+
+| Amplifier Signal | Buck Converter Signal |
+| ---------------- | --------------------- |
+| S+               | Vout+                 |
+| S-               | Vout-                 |
+
+<br>
 
 ---
 
-## Step 4: Connect Blue Pill/Amplifier/Raspberry Pi to system under test (SUT)
+## Step 5: Connect Raspberry Pi and Buck Converter to power
+- If you did not need to complete Step 3.2, plug the USB-micro power cord into the Raspberry Pi and allow the Raspberry Pi to boot up.
+- Plug the barrel jack power cord into the buck converter.
+- Plug the power supply cord into the DC power supply.
+- Connect the DC power supply to the buck converter as guided in the following table:
 
-The system under test 
-
+| DC Power Supply | Buck Converter |
+| --------------- | ------------- |
+| Channel I +     | V1+           |
+| Channel I -     | COM           |
 
