@@ -1,5 +1,8 @@
 ## Step 1: Set up STM32 Blue Pill
 
+
+
+
 ### Step 1.1: Download STM32 Cube IDE
 - Download the latest version of the IDE [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software).
   - **Possible issue:** You click download, accept, and then the download doesn’t actually start.
@@ -119,7 +122,7 @@ The amplifier and its externally connecting signals are shown below.
 
 **NOTE:** This step is different from the original setup step of connecting the Blue Pill to the Raspberry Pi. Before, a UART to USB bus was used, and the Blue Pill was externally powered. Now, the Blue Pill is directly connected to the Raspberry Pi GPIO pins for UART communication and power. Establishing that these direct connections were possible was integral to planning and designing my PCB.
 
-- Connect Blue Pill and Raspberry Pi pins as guided in the following table:
+### Step 3.1: Connect Blue Pill and Raspberry Pi pins as guided in the following table:
 
 | Blue Pill Pin | Amplifier Pin | Raspberry Pi GPIO Pin |
 | ------------- | ------------- | --------------------- |
@@ -131,7 +134,21 @@ The amplifier and its externally connecting signals are shown below.
 
 <br>
 
+### Step 3.2: Enable UART on Raspberry Pi
+- Plug the power cord in to the Raspberry Pi and allow the Raspberry Pi to boot up.
+- Open a terminal and complete the following steps:
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_Work/Images/UART_Raspberry_Pi_steps.png" width = 700>
+  <br>
+  Instructions of how to enable UART on Raspberry Pi.
+</p>
+<br>
+
+
 ---
 
+## Step 4: Connect Blue Pill/Amplifier/Raspberry Pi to system under test (SUT)
+
+The system under test 
 
 
