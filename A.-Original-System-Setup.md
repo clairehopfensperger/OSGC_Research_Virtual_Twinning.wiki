@@ -18,7 +18,7 @@ The following setup and instructions have been slightly altered from the previou
 Here is a schematic depicting the entire system setup and its connections:
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/original_adjusted_setup_schematic.png" width = 1000>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/original_adjusted_setup_schematic.png" width = 1000>
   <br>
   System setup schematic.
 </p>
@@ -50,7 +50,7 @@ Here is a schematic depicting the entire system setup and its connections:
 - Press hammer button or select `Project > Build Project`.
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/STM32CubeIDE_Build_Hammer.png" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_Build_Hammer.png" width = 500>
   <br>
   "Build" hammer button in the top task bar.
 </p>
@@ -61,7 +61,7 @@ Here is a schematic depicting the entire system setup and its connections:
   - **NOTE:** This BOOT pin configuration tells the Blue Pill to use System memory as the boot space, and this setting puts the Blue Pill in "program mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Blue_Pill_BOOT_10.jpg" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/Blue_Pill_BOOT_10.jpg" width = 500>
   <br>
   Image of Blue Pill with BOOT pins in 1-0 position.
 </p>
@@ -86,14 +86,14 @@ Here is a schematic depicting the entire system setup and its connections:
     - **Solution:** This [youtube video](https://www.youtube.com/watch?v=RDrvFFXttAE) may be helpful.
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/STM32CubeIDE_Run_Arrow.png" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_Run_Arrow.png" width = 500>
   <br>
   "Run" green arrow button in the top task bar.
 </p>
 <br>
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/ST_Link_Error.png" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/ST_Link_Error.png" width = 500>
   <br>
   Example of possible issue pop-up when running an STM32 project.
 </p>
@@ -105,7 +105,7 @@ Here is a schematic depicting the entire system setup and its connections:
   - **NOTE:** This BOOT pin configuration tells the Blue Pill to use Main Flash memory as the boot space, and this setting puts the Blue Pill in "operation mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Blue_Pill_BOOT_00.jpg" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/Blue_Pill_BOOT_00.jpg" width = 500>
   <br>
   Image of Blue Pill with BOOT pins in 0-0 position.
 </p>
@@ -118,7 +118,7 @@ Here is a schematic depicting the entire system setup and its connections:
 The amplifier and its externally connecting signals are shown below.
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/setup_amp_board.jpg" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/setup_amp_board.jpg" width = 500>
   <br>
   Image of amplifier board with labeled signal connections. <br>
   (NOTES: The 5 V signal goes into the board Vin pin. S+ and S- go through a highpass filter before going into the board S+/S- pins.) 
@@ -159,7 +159,7 @@ The amplifier and its externally connecting signals are shown below.
 - Open a terminal and complete the following steps:
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/UART_Raspberry_Pi_steps.png" width = 700>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/UART_Raspberry_Pi_steps.png" width = 700>
   <br>
   Instructions of how to enable UART on Raspberry Pi.
 </p>
@@ -216,7 +216,7 @@ The amplifier and its externally connecting signals are shown below.
 - General expected outcome:
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/python_script_general_expected_outcome.png" width = 600>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_script_general_expected_outcome.png" width = 600>
   <br>
   General expected outcome of python script.
 </p>
