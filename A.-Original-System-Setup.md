@@ -28,6 +28,8 @@ Here is a schematic depicting the entire system setup and its connections:
 
 ## Step 1: Set up STM32 Blue Pill
 
+**NOTE:** The Blue Pill part number is `STM32F103C8T6`.
+
 ### Step 1.1: Download STM32 Cube IDE
 - Download the latest version of the IDE [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software).
   - **Possible issue:** You click download, accept, and then the download doesn’t actually start.
