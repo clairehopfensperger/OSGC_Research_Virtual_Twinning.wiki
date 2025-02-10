@@ -211,9 +211,13 @@ The amplifier and its externally connecting signals are shown below.
 
 ## Step 7: Run Python script on Raspberry Pi
 - If you did not need to complete Step 3.2, connect a monitor, keyboard, and mouse to the Raspberry Pi.
-- Open a terminal.
-- Type `cd Documents/ECE\ 449\ Project\ Code` and press `Enter`.
-- Type `python3 ECE_449_RW_to_CSV.py` and press `Enter`.
+- Use your preferred method to transfer the following files to a common directory on the Raspberry Pi:
+  - [Capacitor_Ripple_Simulated_Voltage_10.9.csv](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/Capacitor_Ripple_Simulated_Voltage_10.9.csv)
+  - [ECE_449_RW_to_CSV_adjusted.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/ECE_449_RW_to_CSV_adjusted.py)
+  - [data.csv](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/data.csv)
+- Open a terminal on the Raspberry Pi.
+- Navigate to the directory where you transfered in the previous files using `cd`.
+- Type `python3 ECE_449_RW_to_CSV_adjusted.py` and press `Enter`.
 - When prompted, type 's' and press `Enter` for the script to run.
 - General expected outcome:
 
