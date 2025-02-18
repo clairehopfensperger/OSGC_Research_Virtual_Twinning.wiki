@@ -56,6 +56,15 @@ Here is a schematic depicting the entire system setup and its connections:
   <br>
   "Build" hammer button in the top task bar.
 </p>
+
+- Here is the expected console output:
+  - **NOTE:** It is fine to have warnings as long as you do not have any errors.
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_build_output.png" width = 500>
+  <br>
+  "Build" console output.
+</p>
 <br>
 
 ### Step 1.4: Connect Blue Pill to laptop running STM32 IDE
@@ -68,7 +77,7 @@ Here is a schematic depicting the entire system setup and its connections:
   Image of Blue Pill with BOOT pins in 1-0 position.
 </p>
 
-- Connect the St-Link Pins to the Blue Pill pins as guided in the following table:
+- Connect the ST-Link Pins to the Blue Pill pins as guided in the following table:
 
 | Blue Pill Pin | ST-Link Pin |
 | ------------- | ----------- |
@@ -76,6 +85,12 @@ Here is a schematic depicting the entire system setup and its connections:
 | SWDIO         | 4           |
 | GND           | 6           |
 | 3.3V          | 8           |
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/ST_Link.jpg" width = 500>
+  <br>
+  Image of ST-Link with diagram showing pin numbers.
+</p>
 
 - Plug the USB end of the ST-Link into your computer.
 
@@ -98,6 +113,14 @@ Here is a schematic depicting the entire system setup and its connections:
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/ST_Link_Error.png" width = 500>
   <br>
   Example of possible issue pop-up when running an STM32 project.
+</p>
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_run_output_1of2.png" width = 500> <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_run_output_2of2.png" width = 500>
+  <br>
+  "Run" console output.
 </p>
 <br>
 
@@ -145,7 +168,17 @@ The amplifier and its externally connecting signals are shown below.
 
 **NOTE:** This step is different from the original setup step of connecting the Blue Pill to the Raspberry Pi. Before, a UART to USB bus was used, and the Blue Pill was externally powered. Now, the Blue Pill is directly connected to the Raspberry Pi GPIO pins for UART communication and power. Establishing that these direct connections were possible was integral to planning and designing my PCB.
 
-### Step 3.1: Connect Blue Pill and Raspberry Pi pins as guided in the following table:
+### Step 3.1: Connect Blue Pill to Raspberry Pi
+The Blue Pill, amplifier board, and their internally/externally connecting signals are shown below.
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/setup_Blue_Pill_amp_labeled.png" width = 700>
+  <br>
+  Image of Blue Pill and amplifier board with labeled signal connections. <br> 
+</p>
+<br>
+
+- Using the signal identifiers from the image above, connect the Blue Pill, amplifier, and Raspberry Pi as guided in the following table:
 
 | Blue Pill Pin | Amplifier Pin | Raspberry Pi GPIO Pin |
 | ------------- | ------------- | --------------------- |
