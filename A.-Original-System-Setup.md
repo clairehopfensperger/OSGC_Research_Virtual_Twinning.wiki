@@ -59,8 +59,8 @@ Here is a schematic depicting the entire system setup and its connections:
 <br>
 
 ### Step 1.4: Connect Blue Pill to laptop running STM32 IDE
-- Adjust BOOT pins so that BOOT0 is 1 and BOOT1 is 0.
-  - **NOTE:** This BOOT pin configuration tells the Blue Pill to use System memory as the boot space, and this setting puts the Blue Pill in "program mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
+- Adjust `BOOT` pins so that `BOOT0` is 1 and `BOOT1` is 0.
+  - **NOTE:** This `BOOT` pin configuration tells the Blue Pill to use System memory as the boot space, and this setting puts the Blue Pill in "program mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/Blue_Pill_BOOT_10.jpg" width = 500>
@@ -103,14 +103,16 @@ Here is a schematic depicting the entire system setup and its connections:
 
 ### Step 1.6: Reboot Blue Pill
 - Disconnect Blue Pill from ST-Link and computer.
-- Adjust BOOT pins so that BOOT0 is 0 and BOOT1 is 0.
-  - **NOTE:** This BOOT pin configuration tells the Blue Pill to use Main Flash memory as the boot space, and this setting puts the Blue Pill in "operation mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
+- Adjust `BOOT` pins so that `BOOT0` is 0 and `BOOT1` is 0.
+  - **NOTE:** This `BOOT` pin configuration tells the Blue Pill to use Main Flash memory as the boot space, and this setting puts the Blue Pill in "operation mode" ([source](https://www.electronicshub.org/getting-started-with-stm32f103c8t6-blue-pill/)).
 
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/Blue_Pill_BOOT_00.jpg" width = 500>
   <br>
   Image of Blue Pill with BOOT pins in 0-0 position.
 </p>
+
+- If the Blue Pill was not disconnected from power, press the `Reset` button below the `BOOT` pins.
 <br>
 
 ---
@@ -201,7 +203,7 @@ The amplifier and its externally connecting signals are shown below.
 ## Step 6: Power on Power Supply and Buck Converter
 - Turn on the power supply.
 - Turn on the buck converter.
-- Increase the power supply voltage to 24 V.
+- Increase the power supply voltage from 0 V to 24 V.
   - **Possible issue:** The power supply voltage gets stuck below 24 V.
     - **Solution:** Increase the power supply current and then try to increase the voltage again.
 
@@ -229,12 +231,17 @@ The amplifier and its externally connecting signals are shown below.
 <br>
 
 - Close the plot to end the script execution.
+<br>
+
+- **NOTE:** If the orange line (measured capacitor ripple voltage) is not close in size to the blue line (simulated capacitor ripple voltage), you can adjust the 100k potentiometer (labeled 104) on the amplifier board to adjust the amplitude of the signal. To adjust the DC offset, you can adjust the 10k potentiometer (labeled 103) on the amplifier board. It is helpful to use an oscilloscope to watch the changes happen real-time.
+  - **SUB-NOTE:** The measured capacitor ripple voltage signal should not go below 0 V, and the signal should stay between 0 V and 2 V to best fit the simulated ripple voltage.
 
 <br>
 
 ---
 
 ## Step 8: Powering everything down
+- Decrease power supply voltage from 24 V to 0 V.
 - Turn off buck converter.
 - Turn off DC power supply. 
 - Shut down Raspberry Pi (`Top left Raspberry Pi logo button > Shut Down`).
