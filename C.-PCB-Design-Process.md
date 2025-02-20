@@ -56,7 +56,7 @@ In the end, my schematic turned out pretty similar to the two shown above, aside
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_schematic_Hopfensperger.png" width = 900>
   <br>
-  My schematic of the lowpass filter and amplifier circuitry.
+  My schematic of the lowpass filter and amplifier.
 </p>
 <br>
 
@@ -66,15 +66,25 @@ Once I had the high-pass filter/amplifier schematic figured out, I could connect
 <br>
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/STM32_BluePill_connectors_schematic_Hopfensperger.png" width = 800>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/STM32_BluePill_connectors_schematic_Hopfensperger.png" width = 900>
   <br>
   Blue Pill GPIO header pins schematic with signal connections.<br>
   <br>
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/rPi_GPIO_schematic_Hopfensperger.png" width = 800>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/rPi_GPIO_schematic_Hopfensperger.png" width = 900>
   <br>
   Raspberry Pi 3 GPIO board schematic with signal connections.
 </p>
 <br>
 
+---
+## PCB Layout
+
+Once my schematics were done, I could upload the circuit design to the PCB board and start laying out the components.
+
+Here are some factors that guided my layout decisions:
+- The 2 potentiometers needed to be accessible from the edge of the board because the screws were on the side of the pots instead of the top.
+- The 4 pins used for programming the Blue Pill needed to be easily accessible, ideally from an edge.
+- The 5 test points should be easily accessible for attaching probes, ideally from edges or close to them.
+- The terminal block for the input signal should be on an edge for easy access.
 
 
