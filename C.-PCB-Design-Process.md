@@ -12,14 +12,16 @@ The main goal of my PCB was to condense the [original system setup](https://gith
 ### Bill of Materials
 In order to know what components I needed to include in my schematic, I first needed to make a [bill of materials of the original system setup](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/BOM/BOM%20-%20Previous%20Setup.xlsx).
 
-As I created and revised my PCB schematic, I updated a [new BOM](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/BOM/My%20BOM.xlsx) that tracked all of the components I added to my design, how many of each component I needed, a link to the component on [JLCPCB.com](https://jlcpcb.com/), and several other stats. It was important to me that all of the components I wanted to use were available on [JLCPCB.com](https://jlcpcb.com/) because I wanted to use JLCPCB's PCB fabrication and assembly feature, but in order to do so, you had to use their components.
+As I created and revised my PCB schematic, I updated a [new BOM](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/BOM/My%20BOM.xlsx) that tracked all of the components I added to my design, how many of each component I needed, a link to the component on [JLCPCB.com](https://jlcpcb.com/), and several other stats. It was important to me that all of the components I wanted to use were available on [JLCPCB.com](https://jlcpcb.com/) because I wanted to use JLCPCB's PCB fabrication and assembly feature, but in order to do so, I had to use their components.
 
 Updating my [new BOM](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/BOM/My%20BOM.xlsx) was a constant battle of finding available JLCPCB components that fit my schematic requirements, were available for purchase, and had footprints available for use in Altium. If a component did not have a footprint already available in Altium, I either had to make it myself (which I stuck to only doing surface mount resistors and capacitors based on size parameters laid out in spec sheets), or I had to find a footprint on a 3rd party website (I used [Ultra Librarian](https://www.ultralibrarian.com/?utm_source=google&utm_medium=cpc&utm_campaign=SEM_Branded&gad=1) or [Snap Magic Search](https://www.snapeda.com/)).
 
 <br>
 
 ### Raspberry Pi Hat Template
-The internet is an amazing place. I found this [GitHub repo](https://github.com/NilsMinor/Raspberry-Pi-3-Altium-Template) of a Raspberry Pi 3 hat Altium board template, and using this in my project allowed me to focus on schematic design and layout instead of worrying about if I could design a PCB that would fit on a Raspberry Pi. Truly amazing.
+The internet is an amazing place. I found this [GitHub repo](https://github.com/NilsMinor/Raspberry-Pi-3-Altium-Template) of a Raspberry Pi 3 GPIO hat board template for Altium. Using this template in my project allowed me to focus on schematic design and layout instead of worrying about if I could design a PCB that would fit on a Raspberry Pi. Truly amazing.
+
+The Raspberry Pi GPIO board files included a schematic document and PCB document, and I was able to integrate these into my project. I could connect my schematic to the Raspberry Pi GPIO schematic and then build my PCB on top of the GPIO board.
 
 <br>
 
@@ -44,6 +46,33 @@ Website 2: [Electro Schematics](https://www.electroschematics.com/module/)
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Research/Amplifier/Screenshot%202024-10-29%20at%2010-47-40%20AD620%20IA%20Module.png" width = 700>
   <br>
   AD620 IA Module schematic from Website 2.
+</p>
+<br>
+
+In the end, my schematic turned out pretty similar to the two shown above, aside from having the high-pass filter before the amplifier. One thing I was careful about when making my schematic is ensuring the presence of decoupling capacitors.
+
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_schematic_Hopfensperger.png" width = 900>
+  <br>
+  My schematic of the lowpass filter and amplifier circuitry.
+</p>
+<br>
+
+### Connecting the Schematics
+Once I had the high-pass filter/amplifier schematic figured out, I could connect it to the Raspberry Pi and Blue Pill GPIO pins. I created another schematic for the two Blue Pill 1x20 header pins, and I inserted the Raspberry Pi GPIO board schematic. Then, I connected the three schematic pages together with signal names.
+
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/STM32_BluePill_connectors_schematic_Hopfensperger.png" width = 800>
+  <br>
+  Blue Pill GPIO header pins schematic with signal connections.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/rPi_GPIO_schematic_Hopfensperger.png" width = 800>
+  <br>
+  Raspberry Pi 3 GPIO board schematic with signal connections.
 </p>
 <br>
 
