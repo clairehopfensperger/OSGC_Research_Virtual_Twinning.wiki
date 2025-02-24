@@ -99,7 +99,6 @@ Here are some factors that guided my layout decisions:
 
 ### PCB Layout Images
 
-
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_layout_components_Hopfensperger.png" width = 500>
   <br>
@@ -134,5 +133,61 @@ Here are some factors that guided my layout decisions:
 ---
 ## Fabricating my PCB
 
+### JLCPCB
+I used [JLCPCB.com](https://jlcpcb.com/) for PCB fabrication and assembly. I first bought the components I wanted them to assemble on the board, and then I ordered the PCB for fabrication and assembly. In order to do so, I had to provide the Altium project Gerber files and spreadsheets of [bill of materials](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/BOM/Health%20Monitoring%20rPi%20Hat%20BOM.xlsx) and [component layout](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/BOM/Health%20Monitoring%20rPi%20Hat%20Layout.xlsx).
+
+I followed [this website](https://jlcpcb.com/help/article/How-to-export-Altium-PCB-to-gerber-files) to create the Gerber files. The following table shows the required Gerber files and what they are:
+
+| Filename | Structure Layout       |
+|----------|------------------------|
+| x.GTL    | Top Copper Layer       |
+| x.GBL	   | Bottom Copper Layer    |
+| x.G#	   | Inner Copper Layer     |
+| x.GM#    | Board Mechanical Layer |
+| x.GKO	   | Keep Out Layer         |
+| x.GTO	   | Top Silkscreen         |
+| x.GBO	   | Bottom Silkscreen      |
+| x.GTS    | Top Soldermask         |
+| x.GBS	   | Bottom Soldermask      |
+| x.GTP	   | Top Solderpaste        |
+| x.GBP	   | Bottom Solderpaste     |
+| x.TXT	   | Drill Layer            |
+
+Additional tips on ordering PCBs for fabrication from JLCPCB [here](https://jlcpcb.com/help/article/Instructions-for-ordering).
+
+The minimum PCB order number is 5, and the minimum assembly order is 2 (I think), so I received 5 total PCBs with 2 boards assembled with my ordered parts.
+
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/PCB_images/rPi_hat_assembled_top_Hopfensperger.JPG" width = 600>
+  <br>
+  Top of assembled Raspberry Pi hat PCB.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/PCB_images/rPi_hat_assembled_bottom_Hopfensperger.jpg" width = 600>
+  <br>
+  Bottom of assembled Raspberry Pi hat PCB.
+</p>
+<br>
+
+### Soldering on Additional Components
+JLCPCB did not have all of the components I needed for my PCB, so I listed those components as "Do Not Populate" (DNP) on my BOM and layout spreadsheets and ordered those components separately from [DigiKey.com](https://www.digikey.com/). 
+
+I soldered on the terminal block for the input signal, the 2 1x20 GPIO headers for the Blue Pill, and the 1 2x20 GPIO header for the Raspberry Pi.
+
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/PCB_images/rPi_hat_soldered_top_Hopfensperger.jpg" width = 600>
+  <br>
+  Top of assembled and soldered Raspberry Pi hat PCB.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/PCB_images/rPi_hat_soldered_bottom_Hopfensperger.jpg" width = 600>
+  <br>
+  Bottom of assembled and soldered Raspberry Pi hat PCB.
+</p>
+<br>
+
+I have only ever soldered components onto a PCB one previous time, so this step was a big learning experience for me, and, luckily, everything seemed to go smoothly and all the connections (or at least the important ones) are secure.
 
 
