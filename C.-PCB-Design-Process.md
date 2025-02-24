@@ -1,10 +1,10 @@
 ## Learning how to use Altium Designer
-Having never used Altium Designer before, I spend about a week and a half going through [Altium Education courses](https://education.altium.com/courses/) to familiarize myself with the software, design process, and general rules of thumb for PCB design. I completed Units 1, 2, 3, and most of 4, and I found that these units were very helpful with designing my own PCB.
+Having never used Altium Designer, let alone designed a PCB, before, I spend about a week and a half going through [Altium Education courses](https://education.altium.com/courses/) to familiarize myself with the software, design process, and general rules of thumb for PCB design. I completed Units 1, 2, 3, and most of 4, and I found that these units were very helpful with designing my own PCB.
 
 <br>
 
 ---
-## Creating my PCB Schematic
+## Designing my PCB Schematic
 The main goal of my PCB was to condense the [original system setup](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/wiki/C.-Original-System-Setup) of `high-pass filter > amplifier board > Blue Pill` down to one board. Due to time constraints, I planned to integrate the high-pass filter and amplifier straight into the PCB, and then I planned to include header pins that would allow the Blue Pill to plug straight into the PCB and connect to the amplifier and Raspberry Pi through the PCB.
 
 <br>
@@ -86,5 +86,53 @@ Here are some factors that guided my layout decisions:
 - The 4 pins used for programming the Blue Pill needed to be easily accessible, ideally from an edge.
 - The 5 test points should be easily accessible for attaching probes, ideally from edges or close to them.
 - The terminal block for the input signal should be on an edge for easy access.
+
+<br>
+
+### Layer Stackup
+1. Top signal layer
+2. GND layer
+3. PWR (5 V) layer
+4. Bottom signal layer
+
+<br>
+
+### PCB Layout Images
+
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_layout_components_Hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB layout of components.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_layout_top_Hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB layout of components and top layer signals (red).<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_layout_GNDplane_Hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB GND layer.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_layout_5Vplane_Hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB PWR (5 V) layer.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_layout_bottom_Hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB bottom layer signals (dark blue).<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_3D_top_hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB 3D top.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Altium/health_monitoring_rPi_hat_PCB_3D_bottom_Hopfensperger.png" width = 500>
+  <br>
+  Health monitoring Raspberry Pi hat PCB 3D bottom.
+</p>
+<br>
+
+---
+## Fabricating my PCB
+
 
 
