@@ -1,4 +1,5 @@
 ## System Assembly
+### Connecting Raspberry Pi, Raspberry Pi Hat, and Blue Pill
 I was nervous that my Raspberry Pi hat PCB would not fit together with the Raspberry Pi and Blue Pill, so I was eager to fit them together after soldering on the GPIO headers.
 
 Great news, it all fit together!!
@@ -19,6 +20,8 @@ Great news, it all fit together!!
 A true beauty.
 
 <br>
+
+### Connecting Signal and Oscilloscope
 
 ---
 ## Testing
