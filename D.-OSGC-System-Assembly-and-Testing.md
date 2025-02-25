@@ -21,7 +21,9 @@ A true beauty.
 
 <br>
 
-### Connecting Signal and Oscilloscope
+### Connecting Input Signal and Oscilloscope
+
+
 
 ---
 ## Testing
