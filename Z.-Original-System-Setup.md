@@ -148,16 +148,20 @@ The amplifier and its externally connecting signals are shown below.
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/setup_amp_board.jpg" width = 500>
   <br>
   Image of amplifier board with labeled signal connections. <br>
-  (NOTES: The 5 V signal goes into the board Vin pin. S+ and S- go through a highpass filter before going into the board S+/S- pins.) 
+  (NOTES: The 5 V signal goes into the board Vin pin. S+ and S- go through a highpass filter before going into the board S+/S- pins.)<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Research/Blue%20Pill/BluePill_GPIO_Pinout_diagram.png" width = 700>
+  <br>
+  Blue Pill GPIO pinout diagram.
 </p>
 <br>
 
-- Using the signal identifiers from the image above, connect the Blue Pill and the amplifier as guided in the following table:
+- Using the signal identifiers from the images above, connect the Blue Pill and the amplifier as guided in the following table:
 
-| Blue Pill Pin | Amplifier Signal |
-| ------------- | ---------------- |
-| PA5           | Signal           |
-| GND           | GND              |
+| Amplifier Signal | Blue Pill Pin | 
+| ---------------- | ------------- |
+| Signal           | PA5           |
+| GND              | GND           |
 
 
 <br>
@@ -174,11 +178,15 @@ The Blue Pill, amplifier board, and their internally/externally connecting signa
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/setup_Blue_Pill_amp_labeled.png" width = 700>
   <br>
-  Image of Blue Pill and amplifier board with labeled signal connections. <br> 
+  Image of Blue Pill and amplifier board with labeled signal connections.<br> 
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Research/Raspberry%20Pi/GPIO-Pinout-Diagram-2.png" width = 700>
+  <br>
+  Raspberry Pi 3 GPIO pinout diagram.
 </p>
 <br>
 
-- Using the signal identifiers from the image above, connect the Blue Pill, amplifier, and Raspberry Pi as guided in the following table:
+- Using the signal identifiers from the images above, connect the Blue Pill, amplifier, and Raspberry Pi as guided in the following table:
 
 | Blue Pill Pin | Amplifier Pin | Raspberry Pi GPIO Pin |
 | ------------- | ------------- | --------------------- |
