@@ -24,6 +24,23 @@ Here is a schematic depicting the entire system setup and its connections:
 </p>
 <br>
 
+### System Setup Images
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/02_25_25/IMG_4105.JPG" width = 700>
+  <br>
+  System setup top view.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/02_25_25/IMG_4106.JPG" width = 700>
+  <br>
+  System setup front view.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/02_25_25/IMG_4107.jpg" width = 700>
+  <br>
+  High-pass filter, amplifier, Blue Pill, Raspberry Pi system up-close view.
+</p>
+<br>
+
 ---
 
 ## Step 1: Set up STM32 Blue Pill
@@ -61,7 +78,7 @@ Here is a schematic depicting the entire system setup and its connections:
   - **NOTE:** It is fine to have warnings as long as you do not have any errors.
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_build_output.png" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_build_output.png" width = 600>
   <br>
   "Build" console output.
 </p>
@@ -117,8 +134,8 @@ Here is a schematic depicting the entire system setup and its connections:
 <br>
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_run_output_1of2.png" width = 500> <br>
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_run_output_2of2.png" width = 500>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_run_output_1of2.png" width = 600> <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/STM32CubeIDE_run_output_2of2.png" width = 600>
   <br>
   "Run" console output.
 </p>
@@ -265,7 +282,7 @@ The Blue Pill, amplifier board, and their internally/externally connecting signa
 - General expected outcome:
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_script_general_expected_outcome.png" width = 600>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_script_general_expected_outcome.png" width = 700>
   <br>
   General expected outcome of python script.
 </p>
