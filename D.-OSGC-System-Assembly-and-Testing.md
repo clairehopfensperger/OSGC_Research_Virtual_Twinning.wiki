@@ -85,8 +85,36 @@ The script ran correctly, sampling the amplified capacitor ripple voltage and pl
 ### Adjusting PCB Settings to Correct Signal Gain
 The most likely reason for the incorrect amplifier gain is that the gain potentiometer (100k Ohm pot, labeled '104') must be at the wrong value. When I first tried to spin the screw, it did not seem to make much of a difference in the gain. So, I took the PCB off the Raspberry Pi and checked the potentiometer values with a multimeter. Then, I checked the potentiometer values on the amplifier board from the original setup, and I compared the two sets of values.
 
+<br>
+
 |                           | PCB        | Amp Board   |
 |:-------------------------:|------------|-------------|
 | **Gain Pot (`104`)**      | 78.4k Ohms | 11.47k Ohms |
 | **DC Offset Pot (`103`)** | 9.78k Ohms | 10.42k Ohms |
+
+<br>
+
+The PCB gain pot's value was way higher than the amp board gain pot's, so I turned it down to about the same value and tested the PCB again.
+
+<br>
+
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/IMG_3793.JPG" width = 700>
+  <br>
+  Oscilloscope view of PCB testing after adjusting the gain potentiometer (Jan. 17, 2025). Ch. 1 (yellow) is signal after high-pass filter, Ch. 2 (blue) is signal after amplfier.<br>
+  <br>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/IMG_3794.JPG" width = 700>
+  <br>
+  Raspberry Pi python script output of PCB testing after adjusting the gain potentiometer (Jan. 17, 2025). Blue line is simulated, ideal capacitor ripple voltage, and orange line is sampled, experimental ripple voltage.
+</p>
+<br>
+
+Adjusting the potentiometer worked! Now the gain of the measured signal matches more closely to the simulated signal.
+
+<br>
+
+### Investigating the Weird Signal Dip
+I conferred with my research advisor, Dr. Mark Scott, and after adjusting the Buck converter voltage source and testing the setup with and without the load resistor, we decided that the dip in the signal is probably a more accurate reading of the noise in the system than the original system was able to measure. We think that the leads I am using between each part of the system are not the best quality, so they are probably introducing noise into the signal. This investigation was a good show of the importance of quality equipment in a test setup.
+
 
