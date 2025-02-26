@@ -44,6 +44,7 @@ As shown in the image above, I connected the input signal (S+/-) to the terminal
 ### Verifying Power Levels
 Before I even turned on the power supplies and Buck converter, I wanted to verify that the 5 V and 3.3 V voltage sources coming from the Raspberry Pi were connected correctly throughout the PCB. I used a hand-held multimeter and probed the different points that I knew should be 5 V or 3.3 V, and all of the points I tested were!
 
+After verifying the voltage source levels, I felt confident turning on the power supplies and Buck converter, sending higher voltage levels into the PCB.
 
 <br>
 
@@ -59,9 +60,33 @@ With how I hooked up the oscilloscope probes to the PCB, Ch. 1 should show the s
 </p>
 <br>
 
-At first glance, the high-pass filter and amplifier worked! Upon further inspection, the amplified signal is not at the same gain level as expected from the original setup results, and there are weird dips in the peaks of the amplified signal. Nonetheless, this step was successful enough to be confident in moving on to the next step.
+At first glance, the high-pass filter and amplifier worked! Upon further inspection, the amplified signal is not at the same gain level as expected from the original setup results, and there are weird dips in the peaks of the amplified signal. Nonetheless, this step was successful enough to be confident in moving on to the next step, verifying the Blue Pill functionality.
 
 <br>
 
+### Verifying Blue Pill Functionality
+Since everything was hooked up correctly so far, I had high hopes that the Blue Pill would be correctly connected as well.
 
+On the Raspberry Pi, I navigated to the python script `ECE_449_RW_to_CSV_adjusted.py` and ran it how I usually would for the original system setup.
+
+<br>
+
+<p align = "center">
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/OSGC_PCB_initial_test_rPi_Hopfensperger.png" width = 700>
+  <br>
+  Raspberry Pi python script output of initial PCB testing (Jan. 17, 2025). Blue line is simulated, ideal capacitor ripple voltage, and orange line is sampled, experimental ripple voltage.
+</p>
+<br>
+
+The script ran correctly, sampling the amplified capacitor ripple voltage and plotting it against the simulated, ideal ripple voltage! It was a total win! Though, seeing the sampled voltage in this format really emphasized the incorrect amplifier gain and the weird dip in the peaks of the voltage. Next step, investigate these differences and fix them.
+
+<br>
+
+### Adjusting PCB Settings to Correct Signal Gain
+The most likely reason for the incorrect amplifier gain is that the gain potentiometer (100k Ohm pot, labeled '104') must be at the wrong value. When I first tried to spin the screw, it did not seem to make much of a difference in the gain. So, I took the PCB off the Raspberry Pi and checked the potentiometer values with a multimeter. Then, I checked the potentiometer values on the amplifier board from the original setup, and I compared the two sets of values.
+
+|                           | PCB        | Amp Board   |
+|:-------------------------:|------------|-------------|
+| **Gain Pot (`104`)**      | 78.4k Ohms | 11.47k Ohms |
+| **DC Offset Pot (`103`)** | 9.78k Ohms | 10.42k Ohms |
 
