@@ -15,6 +15,8 @@ The purpose of my research project is to design and fabricate a printed circuit 
 
 The failure prediction system that I am developing my research upon uses virtual twinning, or digital simulation, to compare a simulated model of a capacitor in a power converter to the actual capacitor in the power converter. The system monitors and analyzes different characteristics of the capacitor to determine if the capacitor is near or actively in failure. By condensing this system to one PCB that interacts with a Raspberry Pi, it will be easier to transport because of the decreased size, more affordable due to the reduced amount of equipment required for use, and more scalable as the components included in the design allow for adjustable functionality. All of these factors make this circuit failure prediction system a great choice for space applications where capacity may be limited and the testing needs could change unexpectedly and in real time.
 
+// Raspberry Pi HAT: "Hardware Attached on Top"
+
 <br>
 
 ---
