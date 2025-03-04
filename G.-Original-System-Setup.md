@@ -58,7 +58,7 @@ Here is a schematic depicting the entire system setup and its connections:
 <br>
 
 ### Step 1.2: Open STM32 project
-- If using a pre-existing STM32 Cube IDE project, download it.
+- Dowload STM32 Cube IDE project [Blue_Pill_Sampling](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/STM32_Code/Blue_Pill_Sampling.zip) zip file and unzip project folder.
   - Helpful link for downloading GitHub repos as zipped folders [here](https://download-directory.github.io/).
   - **TIP:** If it's your first time using this IDE and the Blue Pill, try out [this tutorial](https://www.youtube.com/watch?v=MMGTHPxAS5s).
 - To import an existing project, go to `File > Import > General > Existing Projects into Workspace` and then select the desired project.
