@@ -50,7 +50,9 @@ It was important to use `plt.clf()` so I could keep the figure open but still cl
 </p>
 <br>
 
+First, I created a variable `samps` which is how many times the for loop runs/how many times the capacitor ripple voltage is sampled and plotted.
 
+Second, I put all of the code that is responsible for triggering the Blue Pill to sample the voltage (`ser.write('s'.encode())`), opening a csv file to received the sampled data, and plotting the sampled data.
 
 <br>
 
