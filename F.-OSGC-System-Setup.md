@@ -222,7 +222,7 @@ The direction to plug the Raspberry Pi hat into the Raspberry Pi should be intui
 - Use your preferred method to transfer the following files to a common directory on the Raspberry Pi:
   - [Capacitor_Ripple_Simulated_Voltage_10.9.csv](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/Capacitor_Ripple_Simulated_Voltage_10.9.csv)
   - [ECE_449_RW_to_CSV_adjusted.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/ECE_449_RW_to_CSV_adjusted.py)
-    - Alternate option with pseudo-live sampling: [OSGC_virtual_twin.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/OSGC_virtual_twin.py)
+    - Alternate option with pseudo-live sampling: [OSGC_virtual_twin_pseudo_live_sample.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/OSGC_virtual_twin_pseudo_live_sample.py)
   - [data.csv](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/data.csv)
 
 <br>
@@ -230,7 +230,7 @@ The direction to plug the Raspberry Pi hat into the Raspberry Pi should be intui
 ### Step 7.2: [OPTIONAL] Adjust alternate script options if desired
 - Open a file navigator on the Raspberry Pi.
 - Navigate to the directory where you transfered in the previous files.
-- Open [OSGC_virtual_twin.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/OSGC_virtual_twin.py), and it should automatically open in an IDE.
+- Open [OSGC_virtual_twin_pseudo_live_sample.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/OSGC_virtual_twin_pseudo_live_sample.py), and it should automatically open in an IDE.
 
 // GET SCREEN SHOTS TO BETTER EXPLAIN THIS PART
 
@@ -240,7 +240,7 @@ The direction to plug the Raspberry Pi hat into the Raspberry Pi should be intui
 - Open a terminal on the Raspberry Pi.
 - Navigate to the directory where you transfered in the previous files using `cd`.
 - Type `python3 ECE_449_RW_to_CSV_adjusted.py` and press `Enter`.
-  - Alternate option: Type `python3 OSGC_virtual_twin.py` and press `Enter`.
+  - Alternate option: Type `python3 OSGC_virtual_twin_pseudo_live_sample.py` and press `Enter`.
 - When prompted, type 's' and press `Enter` for the script to run.
 - General expected outcome:
   - **NOTE:** If using the alternate script option, you can expect the plot to appear and update several times in a row.
