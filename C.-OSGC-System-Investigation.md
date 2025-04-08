@@ -91,7 +91,6 @@ The Blue Pill operating voltage range is 2.0 to 3.6 V, so I powered it with 3.3 
 <br>
 
 The GPIO pins I configured on the Blue Pill were PA2 as TX, PA3 as RX, and PA5 as V_in. I also configured UART and ADC.
-// revisit ^^
 
 <br>
 
