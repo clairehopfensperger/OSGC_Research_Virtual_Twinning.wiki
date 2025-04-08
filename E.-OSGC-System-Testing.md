@@ -56,7 +56,7 @@ With how I hooked up the oscilloscope probes to the PCB, Ch. 1 should show the s
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/OSGC_PCB_initial_test_oscilloscope_Hopfensperger.png" width = 700>
   <br>
-  Oscilloscope view of initial PCB testing (Jan. 17, 2025). Ch. 1 (yellow) is signal after high-pass filter, Ch. 2 (blue) is signal after amplfier.
+  Oscilloscope view of initial PCB testing. Ch. 1 (yellow) is signal after high-pass filter, Ch. 2 (blue) is signal after amplfier.
 </p>
 <br>
 
@@ -74,7 +74,7 @@ On the Raspberry Pi, I navigated to the python script `ECE_449_RW_to_CSV_adjuste
 <p align = "center">
   <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/OSGC_PCB_initial_test_rPi_Hopfensperger.png" width = 700>
   <br>
-  Raspberry Pi python script output of initial PCB testing (Jan. 17, 2025). Blue line is simulated, ideal capacitor ripple voltage, and orange line is sampled, experimental ripple voltage.
+  Raspberry Pi python script output of initial PCB testing. Blue line is simulated, ideal capacitor ripple voltage, and orange line is sampled, experimental ripple voltage.
 </p>
 <br>
 
@@ -100,13 +100,13 @@ The PCB gain pot's value was way higher than the amp board gain pot's, so I turn
 
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/IMG_3793.JPG" width = 700>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/rPi/new_system_RIGOL_ss_inverse.png" width = 700>
   <br>
-  Oscilloscope view of PCB testing after adjusting the gain potentiometer (Jan. 17, 2025). Ch. 1 (yellow) is signal after high-pass filter, Ch. 2 (blue) is signal after amplfier.<br>
+  Oscilloscope view of PCB testing after adjusting the gain potentiometer. Ch. 1 (yellow) is signal after high-pass filter, Ch. 2 (blue) is signal after amplfier.<br>
   <br>
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/IMG_3794.JPG" width = 700>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/rPi/new_system_rPi_ss1.png" width = 700>
   <br>
-  Raspberry Pi python script output of PCB testing after adjusting the gain potentiometer (Jan. 17, 2025). Blue line is simulated, ideal capacitor ripple voltage, and orange line is sampled, experimental ripple voltage.
+  Raspberry Pi python script output of PCB testing after adjusting the gain potentiometer. Blue line is simulated, ideal capacitor ripple voltage, and orange line is sampled, experimental ripple voltage.
 </p>
 <br>
 
