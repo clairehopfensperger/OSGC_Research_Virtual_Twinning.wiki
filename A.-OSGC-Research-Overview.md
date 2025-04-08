@@ -55,3 +55,10 @@ NASA had developed a similar health monitoring system called the Inductive Monit
 [1] D. L. Iverson, R. Martin, M, Schwabacher, L. Spirkovska, W. Taylor, R. Mackey, J. P. Castle, and V. Baskaran. “General Purpose Data-Driven System Monitoring for Space Operations.” in Journal of Aerospace Computing, Information, and Communication, Volume 9, No. 2, Oct. 2012. [Online]. Available: https://c3.ndc.nasa.gov/dashlink/static/media/publication/IMS_JACIC.pdf
 
 <br>
+
+---
+## Claire's 2025 OSGC Student Research Symposium Presentation
+> Click on the thumbnail below to go to Youtube video!
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/kJepFy95Sf4/0.jpg)](https://www.youtube.com/watch?v=kJepFy95Sf4)
+
