@@ -52,20 +52,13 @@ It was important to use `plt.clf()` so I could keep the figure open but still cl
 
 First, I created a variable `samps` which is how many times the for loop runs/how many times the capacitor ripple voltage is sampled and plotted.
 
-Second, I put all of the code that is responsible for triggering the Blue Pill to sample the voltage (`ser.write('s'.encode())`), opening a csv file to received the sampled data, and plotting the sampled data.
-
-<br>
-
-### Doubling Blue Pill Sample Rate
-// goal: determine how to double sample rate of Blue Pill for more detailed samples and python graphs.
+Second, I put all of the code that is responsible for triggering the Blue Pill to sample the voltage (`ser.write('s'.encode())`), opening a csv file to received the sampled data, and plotting the sampled data in a for loop that iterates `samps` times.
 
 <br>
 
 ---
 ## Research Future work
-
-// goal: determine how to double sample rate of Blue Pill for more detailed samples and python graphs.
-
-// future work: test setup with different power systems to test adjustability and scalability of system.
-
-// build more component models for digital twinning
+- Improve pseudo-live sampling to get sampling as close to live as possible for better visualization of the signal in real time.
+- Double the Blue Pill sample rate for more detailed data sampling and more accurate visual comparison between simulated and sampled signals.
+  - Figure out how to ensure signal ratio is consistent between sampled and simulated signals to see if there is a vertical size difference.
+- Create more digital twin models for more extensive health monitor system testing.
