@@ -22,7 +22,7 @@ To implement this pseudo-live sampling, I adjusted [ECE_449_RW_to_CSV_adjusted.p
   <kbd><img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_adjusted_plot_ss.png" width = 500></kbd>
   <kbd><img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_pseudo_sample_plot_ss.png" width = 500></kbd>
   <br>
-  TOP/LEFT: ECE_449_RW_to_CSV_adjusted.py graph drawing; BOTTOM/RIGHT: OSGC_virtual_twin_pseudo_live_sample.py graph drawing.
+  FIRST: ECE_449_RW_to_CSV_adjusted.py graph drawing; SECOND: OSGC_virtual_twin_pseudo_live_sample.py graph drawing.
 </p>
 <br>
 
@@ -46,7 +46,7 @@ It was important to use `plt.clf()` so I could keep the figure open but still cl
   <kbd><img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_adjusted_trig_csv_ss.png" width = 500></kbd>
   <kbd><img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_pseudo_sample_trig_csv_ss.png" width = 500></kbd>
   <br>
-  TOP/LEFT: ECE_449_RW_to_CSV_adjusted.py csv writing; BOTTOM/RIGHT: OSGC_virtual_twin_pseudo_live_sample.py csv writing.
+  FIRST: ECE_449_RW_to_CSV_adjusted.py csv writing; SECOND: OSGC_virtual_twin_pseudo_live_sample.py csv writing.
 </p>
 <br>
 
