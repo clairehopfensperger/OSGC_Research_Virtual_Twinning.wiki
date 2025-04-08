@@ -282,7 +282,7 @@ The Blue Pill, amplifier board, and their internally/externally connecting signa
 - General expected outcome:
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Misc/python_script_general_expected_outcome.png" width = 700>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/rPi/old_system_rPi_ss1.png" width = 700>
   <br>
   General expected outcome of python script.
 </p>
