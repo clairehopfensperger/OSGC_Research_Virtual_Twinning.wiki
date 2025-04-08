@@ -231,8 +231,7 @@ The direction to plug the Raspberry Pi hat into the Raspberry Pi should be intui
 - Open a file navigator on the Raspberry Pi.
 - Navigate to the directory where you transfered in the previous files.
 - Open [OSGC_virtual_twin_pseudo_live_sample.py](https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Project%20Parts/Raspberry_Pi/OSGC_virtual_twin_pseudo_live_sample.py), and it should automatically open in an IDE.
-
-// GET SCREEN SHOTS TO BETTER EXPLAIN THIS PART
+- To adjust how many times the Blue Pill samples the data, adjust line 94 `samps = 5` to be however many samples you want to take.
 
 <br>
 
@@ -246,7 +245,7 @@ The direction to plug the Raspberry Pi hat into the Raspberry Pi should be intui
   - **NOTE:** If using the alternate script option, you can expect the plot to appear and update several times in a row.
 
 <p align = "center">
-  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/Setup_Images_Results/01_17_25/IMG_3794.JPG" width = 700>
+  <img src = "https://github.com/clairehopfensperger/OSGC_Research_Virtual_Twinning/blob/master/2024_25_OSGC_Work/Images/rPi/new_system_rPi_ss1.png" width = 700>
   <br>
   General expected outcome of python script.
 </p>
