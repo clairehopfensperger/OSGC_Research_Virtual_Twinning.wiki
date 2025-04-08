@@ -50,6 +50,8 @@ With the time I had remaining for this research, I worked to improve the new sys
 
 ## Power Systems Health Monitoring in Space Applications
 
-// 
+NASA had developed a similar health monitoring system called the Inductive Monitoring System (IMS) [1]. IMS is a data-driven anomaly detection system. It extracts “models of normal system operation from archived data,” which it gathers during its learning process by taking measurements of the system during normal operation [1]. Then, during IMS’s monitoring process, the system “reads and normalizes real-time or archived data values” and attempts to fit it to the model [1]. If any of the data parameters are outside of the expected values decided by the model, IMS reports that behavior, and as the parameters stray further from the expected values, the system alerts the user to a potential anomaly [1]. This anomaly detection system is similar to my research’s health monitoring system as it compares a model of the system under test to the measured values of the system under test. My research strives to remove the need for the hardware that is used to measure the normally operating system by replacing it with the digital twin version of the system. Since sensors and other hardware can have failure rates of their own, removing the need for them could result in more reliable health monitoring and, eventually, failure prediction.
+
+[1] D. L. Iverson, R. Martin, M, Schwabacher, L. Spirkovska, W. Taylor, R. Mackey, J. P. Castle, and V. Baskaran. “General Purpose Data-Driven System Monitoring for Space Operations.” in Journal of Aerospace Computing, Information, and Communication, Volume 9, No. 2, Oct. 2012. [Online]. Available: https://c3.ndc.nasa.gov/dashlink/static/media/publication/IMS_JACIC.pdf
 
 <br>
